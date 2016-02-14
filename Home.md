@@ -26,7 +26,7 @@ Import lastest minified JS script (see download section) to your HTML files. Thi
 
 ### Resources
 
-* [User Guide](http://dev.yathit.com/ydn-db/getting-started.html)
+* [User Guide](guide/Getting Started.md)
 * [API Reference](http://dev.yathit.com/api-reference/ydn-db/storage.html)
 * [Demo applications](http://dev.yathit.com/ydn-db/doc/example/index.html)
 * [Example applications](http://yathit.github.io/ydndb-demo/)
